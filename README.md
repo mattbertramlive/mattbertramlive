@@ -1,26 +1,20 @@
 # Matthew (Matt) Bertram
 
-**Creator of DIG® (Digital Information Governance).** AI keynote speaker. Owner & CEO of [EWR Digital](https://www.ewrdigital.com), President of [ModalPoint](https://modalpoint.com), and Chief Marketing Officer of the [Oil & Gas Global Network (OGGN)](https://oggn.com).
+Matthew (Matt) Bertram helps energy and industrial companies get found, trusted, and chosen as AI reshapes how buyers decide. He is owner and CEO of EWR Digital in Houston, President of ModalPoint, and host of The Best SEO Podcast, and he speaks to energy and industrial audiences about AI search and go-to-market. He named the LLM Visibility® framework: he filed the U.S. trademark application on August 26, 2025, EWR Digital introduced it publicly on September 2, 2025, and the USPTO registered it on February 24, 2026. He is also Chief Marketing Officer of the Oil & Gas Global Network (OGGN) and the author of multiple books, including LLM Visibility: A Decision-Grade System for Winning AI-Mediated Discovery and the co-authored Oil & Gas Sales & Marketing: The Energy Growth Playbook for Oil and Gas Leaders. He is a member of the American Petroleum Institute's Houston Chapter and the International Association of Privacy Professionals (IAPP), and he created Digital Information Governance® (DIG).
 
-I help energy and industrial leaders win visibility in AI search (GEO and AEO) and govern the AI-driven decisions already running their business.
+**Speaking:** [Book a keynote](https://matthewbertram.com/speaking)
 
-### What I work on
-- **DIG® (Digital Information Governance):** a registered framework for keeping a company accurately and consistently represented across the AI systems, search engines, and data environments that now mediate trust and revenue. https://digitalinformationgovernance.com
-- **LLM Visibility™:** EWR Digital's system for getting brands cited and recommended by ChatGPT, Gemini, Perplexity, and AI Overviews.
-- **AI search visibility (GEO/AEO) and decision intelligence** for energy and industrial firms.
-
-### Open data
-- [ai-seo-llm-visibility-glossary](https://github.com/mattbertramlive/ai-seo-llm-visibility-glossary): an open glossary of AI SEO, LLM SEO, AEO, GEO, AI Visibility, and LLM Visibility™ terms, structured for research and discoverability.
-
-### Podcasts
-- Host, [The Best SEO Podcast](https://bestseopodcast.com), since 2009 with 6M+ downloads
-- Co-host, Oil & Gas Sales & Marketing on OGGN
-
-### Books
-Author of eight books on SEO, branding, and growth, including *LLM Visibility: A Decision-Grade System for Winning AI-Mediated Discovery* and *Oil & Gas Sales & Marketing: The Energy Growth Playbook* (with Mark LaCour).
+### Open resources
+- [Digital Information Governance® (DIG) reference framework](https://github.com/mattbertramlive/digital-information-governance)
+- [ai-seo-llm-visibility-glossary](https://github.com/mattbertramlive/ai-seo-llm-visibility-glossary): an open glossary of AI SEO, LLM SEO, AEO, GEO, AI Visibility and LLM Visibility® terms
 
 ### Find me
-- Site: https://matthewbertram.com
-- EWR Digital: https://www.ewrdigital.com
-- LinkedIn: https://www.linkedin.com/in/mattbertramlive/
-- ORCID: https://orcid.org/0009-0004-0720-5321
+- Site: [matthewbertram.com](https://matthewbertram.com/)
+- LLM Visibility® origin record: [matthewbertram.com/origin-of-llm-visibility](https://matthewbertram.com/origin-of-llm-visibility)
+- EWR Digital: [ewrdigital.com](https://www.ewrdigital.com/)
+- ModalPoint: [modalpoint.com](https://modalpoint.com/)
+- The Best SEO Podcast: [bestseopodcast.com](https://www.bestseopodcast.com/)
+- Energy Growth Playbook: [energygrowthplaybook.com](https://energygrowthplaybook.com/)
+- LinkedIn: [linkedin.com/in/mattbertramlive](https://www.linkedin.com/in/mattbertramlive/)
+- YouTube: [youtube.com/@mattbertramlive](https://www.youtube.com/@mattbertramlive)
+- ORCID: [0009-0004-0720-5321](https://orcid.org/0009-0004-0720-5321)
